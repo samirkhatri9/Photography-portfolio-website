@@ -12,7 +12,7 @@ function Navbar(){
             <div id="nav-pages">
                 <NavLink to={'/'} className={({ isActive }) => isActive ? "active" : ""}>Home</NavLink>
                 <NavLink to={'/portfolio'} className={({ isActive }) => isActive ? "active" : ""}>Portfolio</NavLink>
-                <NavLink to={'/experience'} className={({ isActive }) => isActive ? "active" : ""}>Experience</NavLink>
+                <NavLink to={'/gallery'} className={({ isActive }) => isActive ? "active" : ""}>Gallery</NavLink>
                 <NavLink to={'/contact'} className={({ isActive }) => isActive ? "active" : ""}>Contact</NavLink>
             </div>
         </nav>

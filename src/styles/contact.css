@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#contact-page{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+}
+#contact-body{
+    width: 100vw;
+    height: 89vh;
+    background-image: url(../assets/contactbg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+#contact-hero{
+    margin-top: 3vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+#contact-hero h1{
+    color: black;
+    font-size: 5rem;
+    font-weight: 400;
+}
+
+#contact-hero h2{
+    margin-top: 2vh;
+    width: 50vw;
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-weight: 300; 
+}
+
+#main-body{
+    display: flex;
+    justify-content: space-between;
+    padding: 5vh 5vw 5vh 5vw;
+}
+.mid{
+    height: 55vh;
+    width: 38vw;
+    border: 2px solid black;
+}
+#mid-left{
+    border: 2px;
+    background-color: rgba(240, 248, 255, 0.1);;
+    position: relative;
+    padding: 3vh 3vw 3vh 3vw;
+    border-radius: 20px;
+    color: black;
+    height: 60vh;
+}
+#mid-left h2{
+    color: black;
+    font-size: 2rem;
+}
+
+#contact-form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+input{
+    background-color: transparent;
+    border-radius: 10px;
+    height: 4vh;
+    border: 2px solid black;
+    text-align: start;
+}
+label{
+    color: black    ;
+}
+#message-inp{
+    height: 10vh;
+}
+button{
+    background-color: transparent;
+    height: 5vh;
+    width: 5vw;
+    position: absolute;
+    right: 4rem;
+    bottom: 1rem;
+    border-radius: 10px;
+    border: 2px solid black;
+}
+button:hover{
+    color: black;
+    background-color: white;
+    cursor: pointer;
+}
+#mid-right{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+    padding: 3vw;
+}
+#contact-details{
+    display: flex;
+    flex-direction: column;
+}
+.detail{
+    display: flex;
+    height: 10vh;
+    width: 30vw;
+    border: 2px solid black;
+    border-radius: 10px;
+    margin-left: 2vw;
+}
+.logo-container{
+    height: 100%;
+    width: 25%;
+    border: 2px solid black;
+}
+#mail-logo{
+    background-image: url(../assets/maillogo.svg);
+    color: black;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    width: 100%;
+}
+img{
+    border: transparent;
+}
